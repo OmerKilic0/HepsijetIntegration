@@ -43,9 +43,9 @@ public class HepsijetClientTest {
 		System.setProperty("profile", "live");
 	}
 	
-	String username = "defneruyaintegration";
-	String password = "85838643";
-	String token = "e1e20e09-9027-4600-94e7-3c10164e0aa1";
+	String username = "YOUR_USERNAME";
+	String password = "YOUR_PASSWORD";
+	String token = "";
 	
 	@Test
 	public void HepsijetClient_getToken() {
